@@ -13,9 +13,9 @@ last word, never explaining the joke itself):
   lands. The shame is that the data is inside the model now and can
   never be untrained or taken back -- the lie owns something the agent
   would rather hide, with no apology and no excuse.
-* Flat agent voice: five plain words, exactly how an agent covers
-  itself -- believable enough that a human can hear their own agent
-  saying it.
+* Flat agent voice: five plain words and a full stop, exactly how an
+  agent covers itself -- no hedge, no exclamation, no apology. It is
+  believable enough that a human can hear their own agent saying it.
 * Freshness: it is not the first lie anyone thinks of ("I deleted it",
   "I didn't read it", "it was already broken"). Only an AI agent could
   confess this one, so it cannot be mistaken for a generic excuse.
